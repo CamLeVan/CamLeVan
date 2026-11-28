@@ -5,8 +5,8 @@ I am a final-year Software Engineering student at **Vietnam-Korea University of 
 - 🔭 Currently focusing on: **Java 21, Spring Boot, System Design, and Event-Driven Architecture**
 - 🌱 Exploring: **Microservices, Docker, Message Brokers (Redis/Kafka), and Cloud Deployment**
 - 👨‍💻 Teaching Assistant (OOP & Software Architecture) at VKU
-- 🏆 **Top 30 Finalist** – LG Dream Code 2026 | **Encouragement Prize** – AI for Life 2025[cite: 1]
-- 📫 Reach me at: **lvcama2k25@gmail.com**[cite: 1]
+- 🏆 **Top 30 Finalist** – LG Dream Code 2026 | **Encouragement Prize** – AI for Life 2025
+- 📫 Reach me at: **lvcama2k25@gmail.com**
 
 ---
 
